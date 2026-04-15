@@ -1,0 +1,68 @@
+
+.job-posting {
+  display: flex;
+  height: 100vh;
+  background: #f7f8fa;
+}
+
+/* ✅ FIX UTAMA */
+.content-wrapper {
+  width: calc(100% - 260px);
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* MAIN CONTENT */
+.job-posting-main {
+  flex: 1;
+
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+/* HEADER */
+.job-posting-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 10px;
+  padding-bottom: 10px;
+}
+
+.job-posting-header h2 {
+  font-size: 28px;
+  font-weight: 700;
+  color: #2563eb;
+}
+
+.job-posting-header p {
+  font-size: 12px;
+  font-weight: 200;
+  color: #64748b;
+}
+
+/* BUTTON */
+.create-job-btn {
+  background: #3b38f5;
+  color: #fff;
+  border: none;
+  border-radius: 24px;
+  padding: 12px 28px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.create-job-btn:hover {
+  background: #2563eb;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .content-wrapper {
+    margin-left: 0;
+    width: 100%;
+  }
+}
